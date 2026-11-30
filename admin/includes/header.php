@@ -83,7 +83,7 @@ require_once __DIR__ . '/auth.php';
         <li class="nav-item"><a class="nav-link <?= $halamanAktif === 'test-email.php' ? 'active' : '' ?>" href="test-email.php"><i class="bi bi-envelope-check me-2"></i>Uji SMTP</a></li>
         <li class="nav-item"><a class="nav-link <?= $halamanAktif === 'layanan.php' ? 'active' : '' ?>" href="layanan.php"><i class="bi bi-wrench-adjustable me-2"></i>Data Layanan</a></li>
         <li class="nav-item"><a class="nav-link <?= $halamanAktif === 'sparepart.php' ? 'active' : '' ?>" href="sparepart.php"><i class="bi bi-box-seam me-2"></i>Data Sparepart</a></li>
-        <li class="nav-item"><a class="nav-link" href="../client/index.php" target="_blank"><i class="bi bi-box-arrow-up-right me-2"></i>Halaman Pelanggan</a></li>
+        <li class="nav-item"><a class="nav-link" href="../index.php" target="_blank"><i class="bi bi-box-arrow-up-right me-2"></i>Lihat Homepage</a></li>
         <li class="nav-item"><a class="nav-link text-danger" href="logout.php"><i class="bi bi-box-arrow-right me-2"></i>Keluar</a></li>
       </ul>
 

@@ -102,7 +102,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
       </div>
     </div>
     <p class="text-center text-white-50 small mt-3">
-      <a href="../client/index.php" class="text-warning text-decoration-none">&larr; Kembali ke halaman pelanggan</a>
+      <a href="../index.php" class="text-warning text-decoration-none">&larr; Kembali ke halaman utama</a>
     </p>
   </div>
 </body>
