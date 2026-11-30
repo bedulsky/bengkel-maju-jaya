@@ -129,7 +129,7 @@ CREATE TABLE `kendaraan` (
   UNIQUE KEY `plat_nomor` (`plat_nomor`),
   KEY `user_id` (`user_id`),
   CONSTRAINT `kendaraan_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -295,7 +295,7 @@ CREATE TABLE `transaksi_servis` (
   CONSTRAINT `transaksi_servis_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`),
   CONSTRAINT `transaksi_servis_ibfk_2` FOREIGN KEY (`kendaraan_id`) REFERENCES `kendaraan` (`id`),
   CONSTRAINT `transaksi_servis_ibfk_3` FOREIGN KEY (`mekanik_id`) REFERENCES `users` (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -328,7 +328,7 @@ CREATE TABLE `users` (
   PRIMARY KEY (`id`),
   UNIQUE KEY `no_hp` (`no_hp`),
   UNIQUE KEY `username` (`username`)
-) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -337,7 +337,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (1,'Administrator','admin','081200000001','Jl. Merdeka No. 45, Jakarta',NULL,'$2y$10$wEwFpFmSemek/NIy1Ci8u.je41MMGH/O8o4GO8kxjwRqoAOyFLsA2','admin','2026-11-30 11:59:44'),(2,'Budi Santoso','budi','081200000002',NULL,NULL,'mekanik123','mekanik','2026-11-30 11:59:44'),(3,'Andi Wijaya','andi','081200000003',NULL,NULL,'mekanik123','mekanik','2026-11-30 11:59:44'),(4,'Sinta Dewi',NULL,'081311112223','Jl. Kenanga No. 5, Jakarta',NULL,NULL,'pelanggan','2026-11-30 11:59:44');
+INSERT INTO `users` VALUES (1,'Administrator','admin','081200000001','Jl. Merdeka No. 45, Jakarta',NULL,'$2y$10$3Cy4WaNyIsXJ1DdOEfqNHuuMmOQ3YUJj8Q2btjOD.iu30Ey2nmvPe','admin','2026-11-30 11:59:44'),(2,'Budi Santoso','budi','081200000002',NULL,NULL,'mekanik123','mekanik','2026-11-30 11:59:44'),(3,'Andi Wijaya','andi','081200000003',NULL,NULL,'mekanik123','mekanik','2026-11-30 11:59:44'),(4,'Sinta Dewi',NULL,'081311112223','Jl. Kenanga No. 5, Jakarta',NULL,NULL,'pelanggan','2026-11-30 11:59:44');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -350,4 +350,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30 12:18:00
+-- Dump completed on 2026-11-30 12:27:54
